@@ -82,7 +82,7 @@ VERIFY_EXPIRE = int(environ.get('VERIFY_EXPIRE', 900))
 
 # Shortlink Info
 SHORTLINK_URL = environ.get('SHORTLINK_URL', 'vplink.in').strip()
-SHORTLINK_API = environ.get('SHORTLINK_API', '4f73a2d88f5fafd86cd808145e73e4696c9486cd').strip()
+SHORTLINK_API = environ.get('SHORTLINK_API', '89031cc004da78c7f98c53f9589fbcee84457776').strip()
 SHORTLINK_MODE = is_enabled(environ.get('SHORTLINK_MODE', True), True)
 if SHORTLINK_MODE and (not SHORTLINK_URL or not SHORTLINK_API):
     import logging as _logging
